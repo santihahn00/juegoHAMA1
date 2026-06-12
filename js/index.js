@@ -354,19 +354,19 @@ document.addEventListener("keydown",function(e){
 
     switch(e.key){
 
-        case "ArrowUp":
+        case "w":
             moverArriba=true;
         break;
 
-        case "ArrowDown":
+        case "s":
             moverAbajo=true;
         break;
 
-        case "ArrowLeft":
+        case "a":
             moverIzquierda=true;
         break;
 
-        case "ArrowRight":
+        case "d":
             moverDerecha=true;
         break;
     }
@@ -375,19 +375,19 @@ document.addEventListener("keyup",function(e){
 
     switch(e.key){
 
-        case "ArrowUp":
+        case "w":
             moverArriba=false;
         break;
 
-        case "ArrowDown":
+        case "s":
             moverAbajo=false;
         break;
 
-        case "ArrowLeft":
+        case "a":
             moverIzquierda=false;
         break;
 
-        case "ArrowRight":
+        case "d":
             moverDerecha=false;
         break;
     }
